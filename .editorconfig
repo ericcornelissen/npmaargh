@@ -18,3 +18,7 @@ indent_style=space
 [*.md]
 indent_size=unset
 indent_style=space
+
+[*.txt]
+indent_size=unset
+indent_style=space

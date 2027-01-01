@@ -30,13 +30,15 @@
     "dependencies"
   ],
   "type": "module",
-  "bin": "./index.js",
+  "bin": {
+    "npmaargh": "index.js"
+  },
   "man": "./npmaargh.1",
   "engines": {
     "node": ">=24",
     "npm": ">=11"
   },
   "dependencies": {
-    "semver": "^7.3.8"
+    "semver": "^7.8.6"
   }
 }
